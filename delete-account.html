@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — DJ Scout</title>
+  <meta name="description" content="How to permanently delete your DJ Scout account and cloud-synced history." />
+  <style>
+    :root {
+      --bg: #050507;
+      --card: #12151D;
+      --border: #242B3A;
+      --accent: #4FC3F7;
+      --teal: #64DFDF;
+      --warn: #FBBF24;
+      --text: #FFFFFF;
+      --text-secondary: #A9B2C3;
+      --muted: #6B7487;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      padding: 36px 20px 64px;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; font-size: 0.9rem; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.2rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.1rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+    p { color: var(--text-secondary); margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ol, ul { color: var(--text-secondary); padding-left: 22px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    a { color: var(--teal); }
+    .warn {
+      background: rgba(251, 191, 36, 0.08);
+      border-left: 3px solid var(--warn);
+      padding: 12px 16px;
+      border-radius: 8px;
+      color: var(--text-secondary);
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--accent);
+      color: #041018;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 12px;
+    }
+    footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav>
+      <a href="index.html">&larr; DJ Scout</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Account &amp; Data Deletion</h1>
+    <p class="meta">
+      App: <strong>DJ Scout: BPM, Key &amp; Genre</strong> (<code>com.geekynawab.easybpm</code>)
+      &middot; Developer: <strong>GeekyNawab</strong>
+    </p>
+
+    <section>
+      <h2>Option 1: Delete Immediately Inside the App (Recommended)</h2>
+      <ol>
+        <li>Open <strong>DJ Scout</strong> on your Android phone while signed in.</li>
+        <li>Tap the <strong>Settings</strong> tab in the bottom navigation bar.</li>
+        <li>Under <strong>ACCOUNT</strong>, tap <strong>Delete account &amp; cloud data</strong>.</li>
+        <li>Confirm <strong>Delete permanently</strong>.</li>
+      </ol>
+      <p>
+        For security, Firebase requires a recent sign-in. If prompted, simply sign out, sign back in,
+        and tap <strong>Delete account &amp; cloud data</strong> again.
+      </p>
+    </section>
+
+    <section>
+      <h2>Option 2: Request Deletion via Email</h2>
+      <p>
+        If you no longer have the app installed, email us from the address associated with your DJ Scout
+        account and we will permanently delete your account and cloud data within <strong>7 days</strong>.
+      </p>
+      <a class="btn" href="mailto:sankethy07@gmail.com?subject=Delete%20DJ%20Scout%20Account&body=Please%20permanently%20delete%20my%20DJ%20Scout%20account%20and%20all%20cloud-synced%20data%20associated%20with%20this%20email%20address.">
+        Email Account Deletion Request
+      </a>
+    </section>
+
+    <section>
+      <h2>What Data Is Deleted vs. Retained</h2>
+      <ul>
+        <li><strong>Permanently deleted:</strong> Your Firebase Authentication user record (email, display name, user ID) and all Cloud Firestore data under your user profile (saved BPM/key/genre scan history and synced tempo preferences).</li>
+        <li><strong>Local device data:</strong> Any scans stored locally on your phone or Wear OS watch can be cleared anytime via History delete or by uninstalling the app.</li>
+        <li><strong>No audio recordings retained:</strong> DJ Scout does not store audio recordings on any server.</li>
+        <li><strong>Billing records:</strong> Google Play retains purchase/subscription receipts in accordance with Google Play policies and tax regulations.</li>
+      </ul>
+      <div class="warn">
+        <strong>Active Subscriptions:</strong> Deleting your DJ Scout account does not automatically cancel an
+        active Google Play subscription. To stop recurring charges, cancel in
+        <strong>Google Play Store &rarr; Profile &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 DJ Scout (GeekyNawab) &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a>
+    </footer>
+  </main>
+</body>
+</html>

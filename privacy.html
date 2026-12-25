@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DJ Scout</title>
+  <meta name="description" content="Privacy Policy and Data Safety details for DJ Scout: BPM, Key & Genre on Android and Wear OS." />
+  <style>
+    :root {
+      --bg: #050507;
+      --surface: #0E1016;
+      --card: #12151D;
+      --border: #242B3A;
+      --accent: #4FC3F7;
+      --teal: #64DFDF;
+      --text: #FFFFFF;
+      --text-secondary: #A9B2C3;
+      --muted: #6B7487;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      padding: 36px 20px 64px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.3rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    p { color: var(--text-secondary); margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { color: var(--text-secondary); padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    a { color: var(--teal); }
+    .callout {
+      background: rgba(79, 195, 247, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 10px;
+      color: var(--text-secondary);
+    }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav>
+      <a href="index.html">&larr; DJ Scout</a>
+      <a href="delete-account.html">Account Deletion</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      App: <strong>DJ Scout: BPM, Key &amp; Genre</strong> (<code>com.geekynawab.easybpm</code>, Android &amp; Wear OS)
+      &middot; Developer: <strong>GeekyNawab</strong> &middot; Last updated: December 25, 2026
+    </p>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        DJ Scout helps DJs and music lovers detect tempo (BPM), musical &amp; Camelot key, mood,
+        subgenre, and track metadata on Android phones and Wear OS watches. We collect only the
+        minimum data needed to provide these features and never sell your personal information.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Microphone &amp; Audio Processing</h2>
+      <ul>
+        <li><strong>On-device analysis:</strong> Real-time BPM, musical/Camelot key, and mood detection run locally on your device.</li>
+        <li><strong>Subgenre &amp; track recognition:</strong> When you start a scan, short encrypted audio snippets are sent over HTTPS to our Subgenre Classification API (hosted on AWS) and to the AudD Music Recognition API strictly to identify the subgenre and song title/artist.</li>
+        <li><strong>No permanent audio storage:</strong> Audio snippets are processed ephemerally in memory and are not permanently stored or used to identify you personally.</li>
+        <li><strong>Wear OS companion:</strong> When scanning on Wear OS while paired with your phone, short audio chunks are transmitted locally over Bluetooth/Wearable Data Layer to your phone for subgenre/track lookup.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Account Information &amp; Cloud Sync (Optional)</h2>
+      <p>
+        You can use DJ Scout without creating an account. If you choose to sign in with Google or email/password
+        (powered by <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>), we store:
+      </p>
+      <ul>
+        <li>Your Firebase User ID, email address, display name, and last sign-in timestamp.</li>
+        <li>Your tempo range preferences and saved scan history (BPM, key, Camelot code, genre, mood, track label, timestamp, and device source) so your history syncs across your devices.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Subscriptions &amp; Payments</h2>
+      <p>
+        Optional <strong>DJ Scout Pro</strong> subscriptions (weekly and yearly) are processed exclusively by
+        <strong>Google Play Billing</strong>. We never receive or store your credit card or payment details —
+        only your active subscription entitlement status.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Advertising &amp; Consent (Free Tier)</h2>
+      <p>
+        Free users see banner and interstitial ads served by <strong>Google AdMob</strong>. AdMob may collect
+        device identifiers (including Android Advertising ID) and diagnostic signals to serve and measure ads.
+        In regions where consent is required (such as the EEA and UK), DJ Scout presents Google's User Messaging
+        Platform (UMP) consent dialog, and you can update your ad privacy choices anytime in
+        <strong>Settings &rarr; Ad privacy settings</strong>.
+      </p>
+      <p>
+        <strong>DJ Scout Pro</strong> subscribers do not see ads.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Security &amp; Third-Party Services</h2>
+      <p>
+        All network traffic is encrypted in transit using HTTPS/TLS. DJ Scout relies on the following
+        trusted service providers, each governed by their own privacy policies:
+      </p>
+      <ul>
+        <li>Google Firebase (Authentication &amp; Cloud Firestore)</li>
+        <li>Google Play Billing &amp; Google AdMob / UMP</li>
+        <li>Amazon Web Services (ephemeral subgenre classification)</li>
+        <li>AudD (ephemeral song recognition)</li>
+      </ul>
+    </section>
+
+    <section id="account-deletion">
+      <h2>7. Account &amp; Data Deletion</h2>
+      <p>
+        You can permanently delete your DJ Scout account and all associated cloud-synced data at any time:
+      </p>
+      <ul>
+        <li><strong>In the app:</strong> Open <strong>DJ Scout &rarr; Settings &rarr; Delete account &amp; cloud data</strong> and confirm. This immediately deletes your Firebase Auth account and all Firestore profile, settings, and synced history records.</li>
+        <li><strong>By email:</strong> Send a deletion request from your account email to <a href="mailto:sankethy07@gmail.com">sankethy07@gmail.com</a> with subject <em>"Delete DJ Scout Account"</em>. We will permanently delete your account and cloud data within 7 days.</li>
+      </ul>
+      <div class="callout">
+        See our dedicated <a href="delete-account.html">Account &amp; Data Deletion page</a> for full details.
+        Please note that deleting your account does not automatically cancel an active Google Play subscription —
+        manage or cancel subscriptions in Google Play &rarr; Payments &amp; subscriptions.
+      </div>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>
+        DJ Scout is not directed to children under 13, and we do not knowingly collect personal information
+        from children under 13. If you believe a child has provided personal data, please contact us so we can
+        delete it promptly.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as features evolve. Material changes will be reflected by updating
+        the "Last updated" date at the top of this page. Questions or privacy requests can be sent to
+        <a href="mailto:sankethy07@gmail.com">sankethy07@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 DJ Scout (GeekyNawab) &middot; <a href="index.html">Home</a> &middot; <a href="delete-account.html">Delete Account</a> &middot; <a href="terms.html">Terms</a>
+    </footer>
+  </main>
+</body>
+</html>
